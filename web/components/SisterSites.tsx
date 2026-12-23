@@ -37,6 +37,14 @@ export default function SisterSites({ active }: { active: string }) {
           <img src={`${BASE}/marketmover-mark.png`} alt="" width={16} height={16} />
           MarketMover
         </a>
+        <a
+          className="sister-link"
+          href="https://danieltomaro.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          danieltomaro.com
+        </a>
       </div>
     </div>
   );
